@@ -1,0 +1,41 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette anchored in the original Findeezer stylesheet
+val LightBackground = Color(0xFFF6F3FF)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceElevated = Color(0xFFFAF8FF)
+val LightInk = Color(0xFF1C1233)
+val LightMutedInk = Color(0xFF665C80)
+val LightAccent = Color(0xFF7B22E0)
+val LightAccentDeep = Color(0xFF5D13B3)
+val LightAccentContainer = Color(0xFFEBDCFF)
+val LightOnAccentContainer = Color(0xFF2B0059)
+val LightHairline = Color(0xFFDDD3F2)
+val LightSecondaryAccent = Color(0xFFD946EF)
+val LightAuraStart = Color(0x2B7B22E0)
+val LightAuraEnd = Color(0x00F6F3FF)
+val LightSuccess = Color(0xFF0F8A5F)
+val LightSuccessContainer = Color(0xFFD6F5E8)
+val LightError = Color(0xFFBA1A1A)
+val LightErrorContainer = Color(0xFFFFDAD6)
+
+// Dark palette anchored in the original Findeezer stylesheet
+val DarkBackground = Color(0xFF150D27)
+val DarkSurface = Color(0xFF211639)
+val DarkSurfaceElevated = Color(0xFF2B1E49)
+val DarkInk = Color(0xFFF3EEFF)
+val DarkMutedInk = Color(0xFFB4A8D0)
+val DarkAccent = Color(0xFFA855F7)
+val DarkAccentDeep = Color(0xFF9333EA)
+val DarkAccentContainer = Color(0xFF3E1C6A)
+val DarkOnAccentContainer = Color(0xFFF0DBFF)
+val DarkHairline = Color(0xFF3A2A5E)
+val DarkSecondaryAccent = Color(0xFFE879F9)
+val DarkAuraStart = Color(0x3DA855F7)
+val DarkAuraEnd = Color(0x00150D27)
+val DarkSuccess = Color(0xFF5EE2B0)
+val DarkSuccessContainer = Color(0xFF133A2E)
+val DarkError = Color(0xFFFFB4AB)
+val DarkErrorContainer = Color(0xFF5E1B1B)

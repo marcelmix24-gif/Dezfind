@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Equalizer bars arranged inside a bold rounded soundwave/discovery mark -->
+    <!-- Left short bar -->
+    <path
+        android:fillColor="#FFE9D5FF"
+        android:pathData="M31,47a3.5,3.5 0,0 1,7 0v14a3.5,3.5 0,0 1,-7 0z" />
+    <!-- Mid-left tall bar -->
+    <path
+        android:fillColor="#FFF6F3FF"
+        android:pathData="M42,35a3.5,3.5 0,0 1,7 0v38a3.5,3.5 0,0 1,-7 0z" />
+    <!-- Center play/beat tall bar -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M53,30a3.5,3.5 0,0 1,7 0v42a3.5,3.5 0,0 1,-7 0z" />
+    <!-- Mid-right medium bar -->
+    <path
+        android:fillColor="#FFF6F3FF"
+        android:pathData="M64,39a3.5,3.5 0,0 1,7 0v26a3.5,3.5 0,0 1,-7 0z" />
+    <!-- Right short accent bar + subtle magnifier tail representing playlist finder -->
+    <path
+        android:fillColor="#FFC084FC"
+        android:pathData="M75,45a3.5,3.5 0,0 1,7 0v12a3.5,3.5 0,0 1,-7 0z" />
+    <!-- Base pulse dot -->
+    <path
+        android:fillColor="#FFE879F9"
+        android:pathData="M56.5,77.5a3.5,3.5 0,1 0,0.01 0z" />
+</vector>

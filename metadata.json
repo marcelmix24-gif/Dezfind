@@ -1,0 +1,6 @@
+{
+  "name": "Findeezer",
+  "description": "Buscador de playlists de Deezer con música latina popular, copia rápida de enlaces y envío directo a Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
